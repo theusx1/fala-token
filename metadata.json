@@ -1,0 +1,10 @@
+{
+  "name": "Papagaio Falastrão",
+  "symbol": "FALA",
+  "description": "Papagaio Falastrão ($FALA) — aqui o papo é reto. Um token meme irreverente, debochado e sem papas na língua.",
+  "image": "https://i.imgur.com/CssAOFL.jpeg",
+  "attributes": [
+    { "trait_type": "Atitude", "value": "Debochado" },
+    { "trait_type": "Estilo", "value": "Óculos escuro" }
+  ]
+}
